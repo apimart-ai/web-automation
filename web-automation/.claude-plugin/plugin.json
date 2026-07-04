@@ -1,0 +1,10 @@
+{
+  "name": "web-automation",
+  "version": "0.1.0",
+  "description": "浏览器 UI 自动化构建 skill：驱动网站/控制台做批量账号操作（登录/注册/充值/取 token），先摸页面出地图再写码；按任务选 Playwright / DrissionPage / 浏览器 MCP；等信号不死等、逐项隔离、结果留痕+去重+续跑、支付类钱不可逆。",
+  "author": {
+    "name": "apimart-ai",
+    "url": "https://github.com/apimart-ai"
+  },
+  "keywords": ["automation", "browser", "playwright", "drissionpage", "scraping", "batch"]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "apimart-web-automation",
+  "owner": {
+    "name": "apimart-ai",
+    "url": "https://github.com/apimart-ai"
+  },
+  "plugins": [
+    {
+      "name": "web-automation",
+      "source": "./web-automation",
+      "description": "浏览器 UI 自动化构建 skill：驱动网站/控制台做批量账号操作（登录/注册/充值/取 token），照页面点不逆向接口；可选 Playwright / DrissionPage / 浏览器 MCP。"
+    }
+  ]
+}
